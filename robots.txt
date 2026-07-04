@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: ჩაანაცვლე რეალური დომენით
+Sitemap: https://senna.ge/sitemap.xml
